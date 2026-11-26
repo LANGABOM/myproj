@@ -1,0 +1,11 @@
+import { ArrowDownRight, ArrowRight, Asterisk, Leaf, PackageCheck, Truck } from "lucide-react";
+import { ProductCatalog } from "@/components/shop/product-catalog";
+
+export default function Home() {
+  return <>
+    <section className="hero page-width"><div className="hero-copy"><div className="section-eyebrow"><span className="tiny-square" />LESS, BUT BETTER.</div><h1>Good objects.<br />Better <span>everydays.</span></h1><p>Thoughtfully chosen pieces for the spaces you call home. Simple in form. Full of feeling.</p><a href="#collection" className="button button-dark">Explore the collection <ArrowRight size={18} /></a><div className="hero-bottom"><span>A considered way to live.</span><ArrowDownRight size={27} strokeWidth={1.3} /></div></div><div className="hero-image"><img src="https://images.unsplash.com/photo-1616486338812-3dadae4b4ace?auto=format&fit=crop&w=1400&q=90" alt="A calm, sunlit living room with natural materials and warm neutral furnishings" fetchPriority="high" /><div className="hero-stamp"><Asterisk size={31} strokeWidth={1.2} /><span>Made for<br />the everyday.</span></div><div className="hero-image-label"><span>THE ART OF FEELING AT HOME</span><span>01 — 10</span></div></div></section>
+    <div className="values-strip page-width"><div><Leaf size={19} strokeWidth={1.4} /><span>Thoughtfully selected</span></div><span className="value-divider" /><div><PackageCheck size={19} strokeWidth={1.4} /><span>Good design, honest prices</span></div><span className="value-divider" /><div><Truck size={20} strokeWidth={1.4} /><span>Free shipping over $150</span></div><span className="values-note">A little intention goes a long way.</span></div>
+    <ProductCatalog />
+    <section id="story" className="story page-width"><div className="story-symbol"><Asterisk strokeWidth={0.9} /></div><div><div className="section-eyebrow">OUR PHILOSOPHY</div><h2>Make room for what matters.</h2><p>We believe the things we surround ourselves with should feel as good as they look. A quieter corner. A favorite cup. A seat that invites you to stay. Good design makes everyday life a little better.</p></div><a href="#collection" className="story-link">Find your good thing <ArrowRight size={19} /></a></section>
+  </>;
+}
